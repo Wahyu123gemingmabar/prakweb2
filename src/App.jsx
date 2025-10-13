@@ -1,46 +1,16 @@
-import React from 'react'
-import './App.css'
-import profile from './assets/profile.png' // pastikan nama file sama
+import React from 'react';
 
-const App = () => {
+export default function App() {
   return (
-    <div>
-      <header>
-        <div className="logo">MASUD</div>
-        <nav>
-          <ul>
-            <li><a href="#">HOME</a></li>
-            <li><a href="#">ABOUT</a></li>
-            <li><a href="#">SERVICE</a></li>
-            <li><a href="#">PORTFOLIO</a></li>
-            <li><a href="#">BLOG</a></li>
-            <li><a href="#">CONTACT</a></li>
-          </ul>
-        </nav>
-      </header>
-
-      <section className="hero">
-        <div className="hero-text">
-          <h3>WELCOME!</h3>
-          <h1>I Am Web Designer</h1>
-          <p>
-            I'm a Web Developer with extensive experience for over 5 years.
-            My expertise is to create and Website design, graphic design and many more...
-          </p>
-          <div className="social-icons">
-            <a href="#"><i className="fab fa-facebook-f"></i></a>
-            <a href="#"><i className="fab fa-twitter"></i></a>
-            <a href="#"><i className="fab fa-linkedin-in"></i></a>
-            <a href="#"><i className="fab fa-instagram"></i></a>
-            <a href="#"><i className="fab fa-behance"></i></a>
-          </div>
-        </div>
-        <div className="hero-image">
-          <img src={profile} alt="Profile" />
-        </div>
-      </section>
+    <div className="container">
+      <h1>Saya Avizena</h1>
+      <p>Ini portofolio saya.</p>
+      <img src="/profile.jpg" alt="Foto Profil" width="200" />
+      <ul>
+        <li><strong>Proyek 1:</strong> instagram https://www.instagram.com/aviz_zeuna?igsh=djZqdHpyb2I3bXE3</li>
+        <li><strong>Proyek 2:</strong> facebook https://www.facebook.com/share/16JKuqoA4M/</li>
+        <li><strong>Proyek 3:</strong> Youtube https://youtube.com/@muhamadavizenaismatulloh?si=rHRYKaW929EvPKwM</li>
+      </ul>
     </div>
-  )
+  );
 }
-
-export default App
