@@ -1,16 +1,46 @@
-import React from 'react';
+import React from 'react'
+import './App.css'
+import profile from './assets/profile.png' // pastikan nama file sama
 
-export default function App() {
+const App = () => {
   return (
-    <div className="container">
-      <h1>Halo, Saya [Avizena]</h1>
-      <p>Ini adalah portofolio saya.</p>
-      <img src="/profile.jpg" alt="Foto Profil" width="200" />
-      <ul>
-        <li><strong>Proyek 1:</strong> Website Toko Online</li>
-        <li><strong>Proyek 2:</strong> Aplikasi To-Do List</li>
-        <li><strong>Proyek 3:</strong> Portfolio pribadi</li>
-      </ul>
+    <div>
+      <header>
+        <div className="logo">MASUD</div>
+        <nav>
+          <ul>
+            <li><a href="#">HOME</a></li>
+            <li><a href="#">ABOUT</a></li>
+            <li><a href="#">SERVICE</a></li>
+            <li><a href="#">PORTFOLIO</a></li>
+            <li><a href="#">BLOG</a></li>
+            <li><a href="#">CONTACT</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <section className="hero">
+        <div className="hero-text">
+          <h3>WELCOME!</h3>
+          <h1>I Am Web Designer</h1>
+          <p>
+            I'm a Web Developer with extensive experience for over 5 years.
+            My expertise is to create and Website design, graphic design and many more...
+          </p>
+          <div className="social-icons">
+            <a href="#"><i className="fab fa-facebook-f"></i></a>
+            <a href="#"><i className="fab fa-twitter"></i></a>
+            <a href="#"><i className="fab fa-linkedin-in"></i></a>
+            <a href="#"><i className="fab fa-instagram"></i></a>
+            <a href="#"><i className="fab fa-behance"></i></a>
+          </div>
+        </div>
+        <div className="hero-image">
+          <img src={profile} alt="Profile" />
+        </div>
+      </section>
     </div>
-  );
+  )
 }
+
+export default App
