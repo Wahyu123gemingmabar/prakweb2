@@ -3,7 +3,7 @@ import React from 'react';
 export default function App() {
   return (
     <div className="container">
-      <h1>Saya Aviezena</h1>
+      <h1>Saya Avizena</h1>
       <p>Ini portofolio saya.</p>
       <img src="/profile.jpg" alt="Foto Profil" width="200" />
 
